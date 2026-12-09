@@ -81,6 +81,7 @@ Everything:
 * [WebbrowserTools](https://webbrowsertools.com/) - many tools to check fingerprint
 * [My own tool](https://reviewer.eugenebos.com/test) - the only benefit the code is plain, so you can find very easily how everything is tested.
 * [BrowserScan](https://www.browserscan.net/en)
+* [StealthPilot Check](https://stealthpilot.app/antidetect-browser-test) - free test that names the antidetect or automation tool, the real browser and device, and whether a proxy or VPN is used
 
 Automation:
 * [Rebrowser-bot-detector](https://bot-detector.rebrowser.net/) - interesting test where you have to do some automation tasks and it will try to detect you
