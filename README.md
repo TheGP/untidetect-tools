@@ -42,6 +42,7 @@ If you're working on anything related to anti-detection, feel free to join — o
 * [NSTBrowser](https://app.nstbrowser.io/r/NZ0daY) - 30 profiles open/day free, $29(299) for 3000 open profiles per day, quite new on the market 😊
 
 Not checked yet:
+* [Aurorium](https://auroriumbrowser.com/?utm_source=forum&utm_medium=pr_november26&utm_campaign=post&utm_content=en&utm_term=GitHub) - from $6.3/month for 5 (annual billing), API automation from $69.3 for 250, AI-generated fingerprints, Chromium/Firefox/Safari profiles, Android cloud phones, built-in proxies, Cure53 security audit
 * [ShardBrowser](https://github.com/ProxyShard/ShardBrowser)
 * [DonutBrowser](https://donutbrowser.com/) - unlimited local
 * [DashNull](https://dashnull.com) - 10 free, $50 for unlimited profiles, free proxies, no fingerprint edit, but supports VPN 🙄
