@@ -40,6 +40,7 @@ If you're working on anything related to anti-detection, feel free to join — o
 * [Hexium Browser](https://github.com/HeadlessXLabs/hexium-browser) - Playwright `launch()` + patched Chromium 151 (C++ personas, no JS injectors). Linux x86_64 alpha, PyPI `hexium-browser`, AGPL 😊
 * [BitBrowser](https://www.bitbrowser.net/) - 10 free, 50/$9, antidetect from Hong Kong 😊
 * [NSTBrowser](https://app.nstbrowser.io/r/NZ0daY) - 30 profiles open/day free, $29(299) for 3000 open profiles per day, quite new on the market 😊
+* [TabGecko](https://tabgecko.com/) - 10 free profiles, €9.99/month for 25,000 profiles; Chromium & Firefox engines on Windows & macOS, visual RPA, local REST API & MCP 😊
 
 Not checked yet:
 * [ShardBrowser](https://github.com/ProxyShard/ShardBrowser)
