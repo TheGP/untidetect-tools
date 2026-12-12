@@ -55,6 +55,7 @@ Not checked yet:
 * [ADBLogin](https://adblogin.com) - The First anti-detect browser free forever
 * [LinkenSphere](https://linkensphere.info/en/) - $30+/month. One of people found hidden process that it runs, can anyone confirm it?
 * [DisCloak](https://dicloak.com/download?rc=h0k3p25Z) - 5 free, $8/50 profiles
+* [OFF Browser](https://offbrowser.com/) - 1 free, $19 for 10, $49 for 50. Windows (Chrome, Firefox) and Apple Silicon Mac (Chrome, Safari on own WebKit build, iPhone profiles as separate iOS systems). SOCKS5/HTTP/OpenVPN per profile 🙄
 <!--* [Afina](https://afina.io/en) - from $35/m unlimited profiles-->
 
 Useless:
