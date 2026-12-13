@@ -197,6 +197,7 @@ Chrome [launch arguments](https://developer.chrome.com/docs/extensions/reference
 * [Thordata](https://dashboard.thordata.com/register?invitation_code=PL3KADIY) - from $1.8/Gb residential, mobile from $2.2
 * [GeoNode](https://geonode.com/?ref=152763) - $3/Gb (from $0.45)
 * [Soax](https://soax.sjv.io/gONVj5) - starts at $6.6/GB and less
+* [proxy.monster](https://proxy.monster) - residential from $1.50/GB (traffic never expires), static ISP from $2/IP, datacenter from $1.50/IP; no KYC, crypto or card. HTTP(S) and SOCKS5.
 
 # Shops
 Hm. Cant get it right? You can always shortcut:
