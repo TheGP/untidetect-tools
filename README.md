@@ -55,6 +55,7 @@ Not checked yet:
 * [ADBLogin](https://adblogin.com) - The First anti-detect browser free forever
 * [LinkenSphere](https://linkensphere.info/en/) - $30+/month. One of people found hidden process that it runs, can anyone confirm it?
 * [DisCloak](https://dicloak.com/download?rc=h0k3p25Z) - 5 free, $8/50 profiles
+* [Browz](https://gobrowz.com/?ref=gh-untidetect) - 5 free, $4.99 for 20 profiles, $17.99 for 100; Windows, macOS, Linux; fingerprint set in the engine; local API, CLI and MCP server for AI agents 😊
 <!--* [Afina](https://afina.io/en) - from $35/m unlimited profiles-->
 
 Useless:
