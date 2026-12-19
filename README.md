@@ -197,6 +197,7 @@ Chrome [launch arguments](https://developer.chrome.com/docs/extensions/reference
 * [Thordata](https://dashboard.thordata.com/register?invitation_code=PL3KADIY) - from $1.8/Gb residential, mobile from $2.2
 * [GeoNode](https://geonode.com/?ref=152763) - $3/Gb (from $0.45)
 * [Soax](https://soax.sjv.io/gONVj5) - starts at $6.6/GB and less
+* [FlashIP](https://www.flaship.com/) - static residential, static datacenter, dynamic residential and dynamic mobile IPs; 90M+ real exclusive IPs across 195+ countries and regions, 99.9% uptime (pricing on site)
 
 # Shops
 Hm. Cant get it right? You can always shortcut:
