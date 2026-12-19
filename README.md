@@ -43,6 +43,7 @@ If you're working on anything related to anti-detection, feel free to join — o
 
 Not checked yet:
 * [ShardBrowser](https://github.com/ProxyShard/ShardBrowser)
+* [CamouFlow](https://github.com/Tort1k558/Camouflow) - free open-source (MIT) Windows profile manager on Camoufox and CloakBrowser with a built-in AI agent, action recorder, visual scenario editor and run queue 😊
 * [DonutBrowser](https://donutbrowser.com/) - unlimited local
 * [DashNull](https://dashnull.com) - 10 free, $50 for unlimited profiles, free proxies, no fingerprint edit, but supports VPN 🙄
 * [CloakBrowser](https://github.com/CloakHQ/CloakBrowser) - not recent core free, $19+ [Multizen](https://getmultizen.com/) profile manager for cloak 
