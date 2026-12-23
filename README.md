@@ -106,6 +106,7 @@ Connection:
 * [FingerBank](https://fingerbank.org/) - API for checking TCP fingerprints by signature (Ja3 can [get here](https://tls.peet.ws/))
 * [DnsLeakRest](https://dnsleaktest.com/results.html) - DNS leak test
 * [BrowserLeaks DNS leak](https://browserleaks.com/dns) - DNS leak test
+* [AnonymFlow DNS leak test](https://www.anonymflow.com/en/tools/dns-leak-test) - DNS leak test that lists the resolvers answering your queries and their country
 
 Offline:
 * [Extension-detector](https://z0ccc.github.io/extension-detector/)
