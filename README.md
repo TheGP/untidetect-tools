@@ -55,6 +55,7 @@ Not checked yet:
 * [ADBLogin](https://adblogin.com) - The First anti-detect browser free forever
 * [LinkenSphere](https://linkensphere.info/en/) - $30+/month. One of people found hidden process that it runs, can anyone confirm it?
 * [DisCloak](https://dicloak.com/download?rc=h0k3p25Z) - 5 free, $8/50 profiles
+* [Zeddro](https://zeddro.com/) - 5 free forever, $7.99 for 25 profiles, team seats + profile sharing from Solo, API from $19.99, bundled residential proxies
 <!--* [Afina](https://afina.io/en) - from $35/m unlimited profiles-->
 
 Useless:
