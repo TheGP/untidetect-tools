@@ -55,6 +55,7 @@ Not checked yet:
 * [ADBLogin](https://adblogin.com) - The First anti-detect browser free forever
 * [LinkenSphere](https://linkensphere.info/en/) - $30+/month. One of people found hidden process that it runs, can anyone confirm it?
 * [DisCloak](https://dicloak.com/download?rc=h0k3p25Z) - 5 free, $8/50 profiles
+* [Driftstack](https://driftstack.io/) - 7-day free trial, from $59/month. Cloud iPhone Safari on Apple WebKit (17 iPhone models, BYOP SOCKS5, REST API, Python/TS/Go SDKs & MCP included) 😊
 <!--* [Afina](https://afina.io/en) - from $35/m unlimited profiles-->
 
 Useless:
